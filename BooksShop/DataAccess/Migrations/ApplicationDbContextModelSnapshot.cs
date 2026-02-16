@@ -17,7 +17,7 @@ namespace BooksShop.DataAccess.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "9.0.10")
+                .HasAnnotation("ProductVersion", "10.0.3")
                 .HasAnnotation("Relational:MaxIdentifierLength", 128);
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
@@ -127,7 +127,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasIndex("ApplicationUserId");
 
-                    b.ToTable("ApplicationUserOTPs");
+                    b.ToTable("ApplicationUserOTPs", (string)null);
                 });
 
             modelBuilder.Entity("BooksShop.Models.Auther", b =>
@@ -144,7 +144,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Authers");
+                    b.ToTable("Authers", (string)null);
                 });
 
             modelBuilder.Entity("BooksShop.Models.Cart", b =>
@@ -165,7 +165,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasIndex("ApplicationUserId");
 
-                    b.ToTable("Carts");
+                    b.ToTable("Carts", (string)null);
                 });
 
             modelBuilder.Entity("BooksShop.Models.Category", b =>
@@ -189,7 +189,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Categories");
+                    b.ToTable("Categories", (string)null);
                 });
 
             modelBuilder.Entity("BooksShop.Models.Promotion", b =>
@@ -223,7 +223,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasIndex("BookId");
 
-                    b.ToTable("Promotions");
+                    b.ToTable("Promotions", (string)null);
                 });
 
             modelBuilder.Entity("BooksShop.Models.Publisher", b =>
@@ -247,7 +247,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Publishers");
+                    b.ToTable("Publishers", (string)null);
                 });
 
             modelBuilder.Entity("CinemaSystem.Models.Book", b =>
@@ -311,7 +311,7 @@ namespace BooksShop.DataAccess.Migrations
 
                     b.HasIndex("PublisherId");
 
-                    b.ToTable("books");
+                    b.ToTable("books", (string)null);
                 });
 
             modelBuilder.Entity("Microsoft.AspNetCore.Identity.IdentityRole", b =>

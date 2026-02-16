@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CinemaSystem.Models;
+using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
 using System.Threading.Tasks;
 
@@ -21,6 +22,10 @@ namespace BooksShop.Repositories
         {
             var result = await _dbSet.AddAsync(entity, cancellationToken);
             return result.Entity;
+        }
+        public async Task AddRangeAsync(IEnumerable<Book> products, CancellationToken cancellationToken = default)
+        {
+            await _context.AddRangeAsync(products, cancellationToken);
         }
         public void Update(T entity)
         {

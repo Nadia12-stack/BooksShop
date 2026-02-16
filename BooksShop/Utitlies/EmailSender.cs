@@ -12,11 +12,11 @@ namespace BooksShop.Utitlies
             {
                 EnableSsl = true,
                 UseDefaultCredentials = false,
-                Credentials = new NetworkCredential("mohamedashrafmahmoudgad@gmail.com", "itdy eqlh ppfs lytl")
+                Credentials = new NetworkCredential("nadiaEmad132@gmail.com", "itdy eqlh ppfs lytl")
             };
 
             return client.SendMailAsync(
-            new MailMessage(from: "mohamedashrafmahmoudgad@gmail.com",
+            new MailMessage(from: "nadiaEmad132@gmail.com",
                             to: email,
                             subject,
                             htmlMessage

@@ -1,4 +1,5 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using CinemaSystem.Models;
+using Microsoft.EntityFrameworkCore;
 using System.Linq.Expressions;
 
 namespace BooksShop.Repositories.IRepositories
@@ -8,6 +9,8 @@ namespace BooksShop.Repositories.IRepositories
         Task<T> AddAsync(T entity, CancellationToken cancellationToken = default);
         void Update(T entity);
         void Delete(T entity);
+
+        Task AddRangeAsync(IEnumerable<Book> products, CancellationToken cancellationToken = default);
 
         Task<IEnumerable<T>> GetAsync(
             Expression<Func<T, bool>>? expression = null,

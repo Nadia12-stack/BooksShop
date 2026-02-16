@@ -58,8 +58,8 @@ namespace BooksShop.Areas.Identity.Controllers
             var token = await _userManager.GenerateEmailConfirmationTokenAsync(user);
             var link = Url.Action(nameof(ConfirmEmail), "Account", new { area = "Identity", token, userId = user.Id }, Request.Scheme);
 
-            await _emailSender.SendEmailAsync(registerRequest.Email, "Ecommerce 519 - Confirm Your Email!"
-                , $"<h1>Confirm Your Email By Clicking <a href='{link}'>Here</a></h1>");
+            await _emailSender.SendEmailAsync(registerRequest.Email, "Confirm Your Email!"
+                , $"<h1>Confirm Your Email By Clicking <a href='{link}'>OK</a></h1>");
 
             await _userManager.AddToRoleAsync(user, SD.CUSTOMER_ROLE);
 
@@ -189,8 +189,8 @@ namespace BooksShop.Areas.Identity.Controllers
             var token = await _userManager.GenerateEmailConfirmationTokenAsync(user);
             var link = Url.Action(nameof(ConfirmEmail), "Account", new { area = "Identity", token, userId = user.Id }, Request.Scheme);
 
-            await _emailSender.SendEmailAsync(user.Email!, "Ecommerce 519 - Resend Confirm Your Email!"
-                , $"<h1>Confirm Your Email By Clicking <a href='{link}'>Here</a></h1>");
+            await _emailSender.SendEmailAsync(user.Email!, "Resend Confirm Your Email!"
+                , $"<h1>Confirm Your Email By Clicking <a href='{link}'>OK</a></h1>");
 
             return Ok(new
             {
@@ -238,7 +238,7 @@ namespace BooksShop.Areas.Identity.Controllers
             });
             await _applicationUserOTPRepository.CommitAsync();
 
-            await _emailSender.SendEmailAsync(user.Email!, "Ecommerce 519 - Reset Your Password"
+            await _emailSender.SendEmailAsync(user.Email!, "Reset Your Password"
                 , $"<h1>Use This OTP: {otp} To Reset Your Account. Don't share it.</h1>");
 
             return CreatedAtAction("ValidateOTP", new { userId = user.Id });

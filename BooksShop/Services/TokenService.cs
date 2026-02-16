@@ -15,7 +15,7 @@ namespace BooksShop.Services
 
             var tokeOptions = new JwtSecurityToken(
                 issuer: "https://localhost:7049",
-                audience: "https://localhost:7049,https://localhost:4200",
+                audience: "https://localhost:7070,https://localhost:5155",
                 claims: claims,
                 expires: DateTime.UtcNow.AddMinutes(30),
                 signingCredentials: signingCredentials

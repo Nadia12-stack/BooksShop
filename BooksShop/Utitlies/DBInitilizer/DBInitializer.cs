@@ -35,7 +35,7 @@ namespace BooksShop.Utitlies.DBInitilizer
 
                     _userManager.CreateAsync(new()
                     {
-                        Email = "superadmin@eraasoft.com",
+                        Email = "superadmin@Maintra.com",
                         UserName = "SuperAdmin",
                         EmailConfirmed = true,
                         FirstName = "Super",

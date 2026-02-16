@@ -13,11 +13,11 @@ namespace BooksShop.Areas.Admin.Controllers
     public class BooksController : ControllerBase
     {
         private readonly ApplicationDbContext _context;// = new();
-        private readonly IBookRepository _bookRepository;
         private readonly IRepository<Category> _categoryRepository;// = new();
+        private readonly IRepository<Book> _bookRepository;// = new();
         private readonly ILogger<BooksController> _logger;
 
-        public BooksController(ApplicationDbContext context, IBookRepository bookRepository, IRepository<Category> categoryRepository , ILogger<BooksController> logger)
+        public BooksController(ApplicationDbContext context, IRepository<Category> categoryRepository, IRepository<Book> bookRepository, ILogger<BooksController> logger)
         {
             _context = context;
             _bookRepository = bookRepository;
